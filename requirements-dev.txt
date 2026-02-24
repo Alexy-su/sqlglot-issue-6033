@@ -1,0 +1,22 @@
+# requirements-dev.txt
+# Test frameworks
+pytest==8.3.5
+pytest-cov==6.0.0
+unittest2==1.1.0
+
+# Code quality
+black==24.10.0
+ruff==0.9.6
+mypy==1.15.0
+pre-commit==4.1.0
+
+# Data science / databases (for tests)
+duckdb==1.2.0
+numpy==2.2.3
+pandas==2.2.3
+
+# Time zones
+pytz==2024.2
+
+# Other utilities
+typing-extensions==4.12.2

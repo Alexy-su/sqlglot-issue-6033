@@ -1,0 +1,3 @@
+# requirements.txt
+# Pinned to version where issue #6033 exists
+sqlglot==25.8.1
